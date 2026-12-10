@@ -49,6 +49,7 @@
 
 * [Descript](https://www.descript.com/) - 基于文本的音视频剪辑与处理工具。
 * [CapCut AI](https://www.capcut.com/) - 智能剪辑与自动字幕生成工具。
+* [Orkas](https://orkas.ai/agents/video-studio/?lang=zh&source=gh_mmjj_video) - 内置 VideoStudio 根据已有素材提出粗剪方案，供审阅后导出成片和独立字幕。桌面应用免费，托管模型可能收费。
 
 ### 🤝 贡献指南
 
@@ -96,6 +97,7 @@ A curated list of awesome AI video tools, AI video ad generators, AI video edito
 
 * [Descript](https://www.descript.com/) - Text-based video and audio editing tool.
 * [CapCut AI](https://www.capcut.com/) - Smart video editor with auto-captions and AI tools.
+* [Orkas](https://orkas.ai/agents/video-studio/?source=gh_mmjj_video) - VideoStudio works inside Orkas to propose a rough cut and export video with a separate caption file after review. The desktop app is free, with possible hosted model charges.
 
 ### 🤝 Contributing
 
