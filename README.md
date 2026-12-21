@@ -32,6 +32,7 @@
 ### 🛍️ 电商与产品视频广告
 
 * [**NovAd**](https://www.novad.ai/) - 粘贴产品 URL 即可自动智能生成电商视频广告。
+* [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) - 从简报与商品参考图制作旁白样片，可按任务 ID 修改，生成按量计费。
 
 ### 🎬 文本/图片转视频 (Text/Image to Video)
 
@@ -79,6 +80,7 @@ A curated list of awesome AI video tools, AI video ad generators, AI video edito
 ### 🛍️ E-commerce & Product Video Ads
 
 * [**NovAd**](https://www.novad.ai/) - Generate high-performing e-commerce AI video ads directly from product links.
+* [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) - Creates narrated product-video drafts from a brief and reference images, with task-based revisions and metered generation.
 
 ### 🎬 Text & Image to Video
 
