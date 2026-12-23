@@ -32,6 +32,7 @@
 ### 🛍️ 电商与产品视频广告
 
 * [**NovAd**](https://www.novad.ai/) - 粘贴产品 URL 即可自动智能生成电商视频广告。
+* [**MartLLM**](https://martllm.com/docs/mcp) - 输入产品链接或提示词即可生成产品图和短视频广告，每次调用前先返回报价。
 
 ### 🎬 文本/图片转视频 (Text/Image to Video)
 
@@ -79,6 +80,7 @@ A curated list of awesome AI video tools, AI video ad generators, AI video edito
 ### 🛍️ E-commerce & Product Video Ads
 
 * [**NovAd**](https://www.novad.ai/) - Generate high-performing e-commerce AI video ads directly from product links.
+* [**MartLLM**](https://martllm.com/docs/mcp) - Generate product shots and short video ads from a product link or prompt, with a cost quote returned before each call.
 
 ### 🎬 Text & Image to Video
 
