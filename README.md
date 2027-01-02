@@ -39,6 +39,7 @@
 * [Pika](https://pika.art/) - 创意文本与图像转视频生成工具。
 * [Luma Dream Machine](https://lumalabs.ai/dream-machine) - 高逼真度 AI 视频生成模型。
 * [Sora](https://openai.com/sora) - OpenAI 推出的文生视频大模型。
+* [GenPlenty](https://genplenty.com/) - 上传照片或生成首帧，用文字描述动作和镜头变化来制作短片。
 
 ### 🗣️ 数字人与 AI 播报视频 (AI Avatars & Presenters)
 
@@ -86,6 +87,7 @@ A curated list of awesome AI video tools, AI video ad generators, AI video edito
 * [Pika](https://pika.art/) - Creative text-to-video and image-to-video platform.
 * [Luma Dream Machine](https://lumalabs.ai/dream-machine) - High-quality, realistic AI video generation model.
 * [Sora](https://openai.com/sora) - Text-to-video model developed by OpenAI.
+* [GenPlenty](https://genplenty.com/) - Animate an uploaded photo or a generated first frame using a prompt for subject and camera motion.
 
 ### 🗣️ AI Avatars & Digital Presenters
 
